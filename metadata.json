@@ -1,0 +1,6 @@
+{
+  "name": "DriveClone",
+  "description": "Salin otomatis seluruh file dan subdirektori folder Google Drive bersama ke Google Drive Anda dengan satu perintah dan jalur tujuan kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
